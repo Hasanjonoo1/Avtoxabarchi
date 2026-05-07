@@ -1,0 +1,271 @@
+t=2026-03-25T09:27:25+0500 lvl=info msg="no configuration paths supplied"
+t=2026-03-25T09:27:25+0500 lvl=info msg="using configuration at default config path" path=C:\\Users\\Surface\\AppData\\Local/ngrok/ngrok.yml
+t=2026-03-25T09:27:25+0500 lvl=info msg="open config file" path=C:\\Users\\Surface\\AppData\\Local\\ngrok\\ngrok.yml err=nil
+t=2026-03-25T09:27:25+0500 lvl=info msg="FIPS 140 mode" enabled=false
+t=2026-03-25T09:27:25+0500 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4040 allow_hosts=[]
+t=2026-03-25T09:27:26+0500 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-25T09:27:26+0500 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-25T09:27:26+0500 lvl=info msg="update available" obj=updater
+t=2026-03-25T09:27:26+0500 lvl=info msg="started tunnel" obj=tunnels name=command_line addr=http://localhost:8080 url=https://boyish-marcus-proportionably.ngrok-free.dev
+t=2026-03-25T09:28:27+0500 lvl=info msg="join connections" obj=join id=7724c70a78d7 l=127.0.0.1:8080 r=91.108.5.99:22822
+t=2026-03-25T09:30:26+0500 lvl=info msg="join connections" obj=join id=ee7fa688d5c8 l=127.0.0.1:8080 r=91.108.5.99:34604
+t=2026-03-25T09:31:35+0500 lvl=info msg="join connections" obj=join id=eb3c6fcfc4d3 l=127.0.0.1:8080 r=91.108.5.99:18600
+t=2026-03-25T09:33:02+0500 lvl=info msg="join connections" obj=join id=8f0826bdd969 l=127.0.0.1:8080 r=91.108.5.99:17754
+t=2026-03-25T09:35:01+0500 lvl=info msg="join connections" obj=join id=07079ca8094f l=127.0.0.1:8080 r=91.108.5.99:19120
+t=2026-03-25T09:37:02+0500 lvl=info msg="join connections" obj=join id=c47f95a1e866 l=127.0.0.1:8080 r=91.108.5.99:61566
+t=2026-03-25T09:38:51+0500 lvl=info msg="join connections" obj=join id=6b5e877bce6f l=127.0.0.1:8080 r=91.108.5.99:41172
+t=2026-03-25T09:39:54+0500 lvl=info msg="join connections" obj=join id=54be5f79488b l=127.0.0.1:8080 r=91.108.5.99:38248
+t=2026-03-25T09:41:47+0500 lvl=info msg="join connections" obj=join id=3cc239b3b039 l=127.0.0.1:8080 r=91.108.5.99:32546
+t=2026-03-25T09:42:53+0500 lvl=info msg="join connections" obj=join id=9bb955a8edc1 l=127.0.0.1:8080 r=91.108.5.99:24226
+t=2026-03-25T09:44:03+0500 lvl=info msg="join connections" obj=join id=ac0dd00b0f73 l=127.0.0.1:8080 r=91.108.5.99:58902
+t=2026-03-25T09:45:30+0500 lvl=info msg="join connections" obj=join id=b94c01d14290 l=127.0.0.1:8080 r=91.108.5.99:18994
+t=2026-03-25T09:47:09+0500 lvl=info msg="join connections" obj=join id=8d8bbf2d0c52 l=127.0.0.1:8080 r=91.108.5.99:46692
+t=2026-03-25T09:48:37+0500 lvl=info msg="join connections" obj=join id=c7caa43d7528 l=127.0.0.1:8080 r=91.108.5.99:20870
+t=2026-03-25T09:50:07+0500 lvl=info msg="join connections" obj=join id=cd7e3b40692c l=127.0.0.1:8080 r=91.108.5.99:36040
+t=2026-03-25T09:51:35+0500 lvl=info msg="join connections" obj=join id=5c4b5ff0690c l=127.0.0.1:8080 r=91.108.5.99:57026
+t=2026-03-25T09:53:36+0500 lvl=info msg="join connections" obj=join id=e59559478344 l=127.0.0.1:8080 r=91.108.5.99:23480
+t=2026-03-25T09:54:43+0500 lvl=info msg="join connections" obj=join id=729c486a9a1c l=127.0.0.1:8080 r=91.108.5.99:25810
+t=2026-03-25T09:55:12+0500 lvl=info msg="join connections" obj=join id=39ae7e939a5c l=127.0.0.1:8080 r=95.214.211.204:49282
+t=2026-03-25T09:55:13+0500 lvl=info msg="join connections" obj=join id=ce5c86a5ea3f l=127.0.0.1:8080 r=95.214.211.204:49282
+t=2026-03-25T09:55:57+0500 lvl=info msg="join connections" obj=join id=6c76b3013d7b l=127.0.0.1:8080 r=91.108.5.99:33090
+t=2026-03-25T09:57:53+0500 lvl=info msg="join connections" obj=join id=09a7efa45ee0 l=127.0.0.1:8080 r=91.108.5.99:36122
+t=2026-03-25T09:59:18+0500 lvl=info msg="join connections" obj=join id=0e3ddbb7b735 l=127.0.0.1:8080 r=91.108.5.99:43956
+t=2026-03-25T10:00:25+0500 lvl=info msg="join connections" obj=join id=77c01dd63cc1 l=127.0.0.1:8080 r=91.108.5.99:63334
+t=2026-03-25T10:01:39+0500 lvl=info msg="join connections" obj=join id=ac3c93098e26 l=127.0.0.1:8080 r=91.108.5.99:62896
+t=2026-03-25T10:02:42+0500 lvl=info msg="join connections" obj=join id=5db3150e857d l=127.0.0.1:8080 r=95.214.211.204:55080
+t=2026-03-25T10:02:43+0500 lvl=info msg="join connections" obj=join id=b76364121d8c l=127.0.0.1:8080 r=95.214.211.204:55080
+t=2026-03-25T10:03:32+0500 lvl=info msg="join connections" obj=join id=a433a2bca159 l=127.0.0.1:8080 r=91.108.5.99:57152
+t=2026-03-25T10:04:42+0500 lvl=info msg="join connections" obj=join id=42fdff337981 l=127.0.0.1:8080 r=91.108.5.99:24164
+t=2026-03-25T10:06:21+0500 lvl=info msg="join connections" obj=join id=ec6073267f1f l=127.0.0.1:8080 r=91.108.5.99:60610
+t=2026-03-25T10:07:54+0500 lvl=info msg="join connections" obj=join id=a7bd7e0335e2 l=127.0.0.1:8080 r=91.108.5.99:33448
+t=2026-03-25T10:09:53+0500 lvl=info msg="join connections" obj=join id=a5c9067f1540 l=127.0.0.1:8080 r=91.108.5.99:17866
+t=2026-03-25T10:11:03+0500 lvl=info msg="join connections" obj=join id=f7353d0c4f3e l=127.0.0.1:8080 r=91.108.5.99:43642
+t=2026-03-25T10:12:54+0500 lvl=info msg="join connections" obj=join id=59e843441967 l=127.0.0.1:8080 r=91.108.5.99:48200
+t=2026-03-25T10:14:54+0500 lvl=info msg="join connections" obj=join id=20c6c89488db l=127.0.0.1:8080 r=91.108.5.99:43680
+t=2026-03-25T10:16:38+0500 lvl=info msg="join connections" obj=join id=1f7e249b7200 l=127.0.0.1:8080 r=91.108.5.99:50408
+t=2026-03-25T10:18:07+0500 lvl=info msg="join connections" obj=join id=7a9bcaf7b765 l=127.0.0.1:8080 r=91.108.5.99:53982
+t=2026-03-25T10:19:17+0500 lvl=info msg="join connections" obj=join id=e222795b10d2 l=127.0.0.1:8080 r=91.108.5.99:24130
+t=2026-03-25T10:20:42+0500 lvl=info msg="join connections" obj=join id=351ca18e267e l=127.0.0.1:8080 r=91.108.5.99:57640
+t=2026-03-25T10:21:44+0500 lvl=info msg="join connections" obj=join id=c0ee46597fee l=127.0.0.1:8080 r=91.108.5.99:62780
+t=2026-03-25T10:23:44+0500 lvl=info msg="join connections" obj=join id=fe44904bf5f6 l=127.0.0.1:8080 r=91.108.5.99:21000
+t=2026-03-25T10:25:38+0500 lvl=info msg="join connections" obj=join id=b2c01bf47eeb l=127.0.0.1:8080 r=91.108.5.99:34862
+t=2026-03-25T10:27:07+0500 lvl=info msg="join connections" obj=join id=b2f7752e2184 l=127.0.0.1:8080 r=91.108.5.99:49300
+t=2026-03-25T10:28:53+0500 lvl=info msg="join connections" obj=join id=460f215afa27 l=127.0.0.1:8080 r=91.108.5.99:54976
+t=2026-03-25T10:30:38+0500 lvl=info msg="join connections" obj=join id=4554fd35c64c l=127.0.0.1:8080 r=91.108.5.99:53100
+t=2026-03-25T10:32:12+0500 lvl=info msg="join connections" obj=join id=eec1a70f9a15 l=127.0.0.1:8080 r=91.108.5.99:23584
+t=2026-03-25T10:33:13+0500 lvl=info msg="join connections" obj=join id=fa7c9151c877 l=127.0.0.1:8080 r=91.108.5.99:46088
+t=2026-03-25T10:34:30+0500 lvl=info msg="join connections" obj=join id=70a12394f16d l=127.0.0.1:8080 r=91.108.5.99:18830
+t=2026-03-25T10:35:35+0500 lvl=info msg="join connections" obj=join id=27ca0537bccb l=127.0.0.1:8080 r=91.108.5.99:43218
+t=2026-03-25T10:37:13+0500 lvl=info msg="join connections" obj=join id=338c26235bdf l=127.0.0.1:8080 r=91.108.5.99:60874
+t=2026-03-25T10:38:52+0500 lvl=info msg="join connections" obj=join id=37b8f1a0f68e l=127.0.0.1:8080 r=91.108.5.99:50814
+t=2026-03-25T10:40:15+0500 lvl=info msg="join connections" obj=join id=a2f81c1dfb74 l=127.0.0.1:8080 r=91.108.5.99:60420
+t=2026-03-25T10:42:08+0500 lvl=info msg="join connections" obj=join id=644fc793c1e1 l=127.0.0.1:8080 r=91.108.5.99:37418
+t=2026-03-25T10:43:14+0500 lvl=info msg="join connections" obj=join id=54714c8e5eca l=127.0.0.1:8080 r=95.214.211.204:16380
+t=2026-03-25T10:43:19+0500 lvl=info msg="join connections" obj=join id=1e9068a265dd l=127.0.0.1:8080 r=95.214.211.204:19859
+t=2026-03-25T10:43:19+0500 lvl=info msg="join connections" obj=join id=d97648907989 l=127.0.0.1:8080 r=95.214.211.204:19859
+t=2026-03-25T10:43:52+0500 lvl=info msg="join connections" obj=join id=ed8ffc0373f7 l=127.0.0.1:8080 r=91.108.5.99:42196
+t=2026-03-25T10:43:54+0500 lvl=info msg="join connections" obj=join id=15137b1263e2 l=127.0.0.1:8080 r=95.214.211.204:42908
+t=2026-03-25T10:43:54+0500 lvl=info msg="join connections" obj=join id=0e23dc69715d l=127.0.0.1:8080 r=95.214.211.204:42908
+t=2026-03-25T10:45:23+0500 lvl=info msg="join connections" obj=join id=7aeb0a2a799a l=127.0.0.1:8080 r=91.108.5.99:39762
+t=2026-03-25T10:46:12+0500 lvl=info msg="join connections" obj=join id=28e4aa8a2a33 l=127.0.0.1:8080 r=95.214.211.204:56319
+t=2026-03-25T10:46:18+0500 lvl=info msg="join connections" obj=join id=b9e09c498ba8 l=127.0.0.1:8080 r=95.214.211.204:60703
+t=2026-03-25T10:46:19+0500 lvl=info msg="join connections" obj=join id=e85d97437e4b l=127.0.0.1:8080 r=95.214.211.204:60703
+t=2026-03-25T10:46:41+0500 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=4b2b474b7374 clientid=d2c0f111484acd4d603ec29bbb96a392
+t=2026-03-25T10:46:41+0500 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=0444ce01a161 err="session closed"
+t=2026-03-25T10:46:51+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2026-03-25T10:46:52+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T10:47:03+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2026-03-25T10:47:05+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T10:47:09+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T10:47:17+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T10:47:33+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T10:48:03+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T10:48:33+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T10:49:03+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T10:49:33+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T10:50:05+0500 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-25T10:50:05+0500 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-25T10:50:21+0500 lvl=info msg="join connections" obj=join id=be775d25cfc1 l=127.0.0.1:8080 r=95.214.211.204:14953
+t=2026-03-25T10:50:54+0500 lvl=info msg="join connections" obj=join id=b5e5db8ed38d l=127.0.0.1:8080 r=91.108.5.99:23328
+t=2026-03-25T10:52:30+0500 lvl=info msg="join connections" obj=join id=4c814ad82f89 l=127.0.0.1:8080 r=91.108.5.99:21704
+t=2026-03-25T10:54:04+0500 lvl=info msg="join connections" obj=join id=e95b3c19e087 l=127.0.0.1:8080 r=91.108.5.99:35788
+t=2026-03-25T10:55:11+0500 lvl=info msg="join connections" obj=join id=25c9dcb66bf7 l=127.0.0.1:8080 r=91.108.5.99:37090
+t=2026-03-25T10:56:37+0500 lvl=info msg="join connections" obj=join id=c7d7418869ae l=127.0.0.1:8080 r=91.108.5.99:52508
+t=2026-03-25T10:58:30+0500 lvl=info msg="join connections" obj=join id=74cff075b7c6 l=127.0.0.1:8080 r=91.108.5.99:19196
+t=2026-03-25T10:59:45+0500 lvl=info msg="join connections" obj=join id=644d0f0c942b l=127.0.0.1:8080 r=91.108.5.99:59602
+t=2026-03-25T11:01:43+0500 lvl=info msg="join connections" obj=join id=c96ddac7e5ca l=127.0.0.1:8080 r=91.108.5.99:40146
+t=2026-03-25T11:03:02+0500 lvl=info msg="join connections" obj=join id=12fadfec2ebb l=127.0.0.1:8080 r=91.108.5.99:57074
+t=2026-03-25T11:04:55+0500 lvl=info msg="join connections" obj=join id=bf8aae94f288 l=127.0.0.1:8080 r=91.108.5.99:24448
+t=2026-03-25T11:06:17+0500 lvl=info msg="join connections" obj=join id=12a6d828e48a l=127.0.0.1:8080 r=95.214.211.204:5925
+t=2026-03-25T11:06:33+0500 lvl=info msg="join connections" obj=join id=f1dc315006aa l=127.0.0.1:8080 r=91.108.5.99:38276
+t=2026-03-25T11:07:43+0500 lvl=info msg="join connections" obj=join id=be5c5f9d97eb l=127.0.0.1:8080 r=91.108.5.99:23718
+t=2026-03-25T11:08:48+0500 lvl=warn msg="failed to open private leg" id=405301decf12 privaddr=localhost:8080 err="dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+t=2026-03-25T11:09:56+0500 lvl=info msg="join connections" obj=join id=b579d43ff366 l=127.0.0.1:8080 r=91.108.5.99:31664
+t=2026-03-25T11:11:28+0500 lvl=info msg="join connections" obj=join id=460050fb5af4 l=127.0.0.1:8080 r=91.108.5.99:40168
+t=2026-03-25T11:11:30+0500 lvl=info msg="join connections" obj=join id=0d0cc3fe5530 l=127.0.0.1:8080 r=95.214.211.204:6854
+t=2026-03-25T11:11:31+0500 lvl=info msg="join connections" obj=join id=f914f6d4999f l=127.0.0.1:8080 r=95.214.211.204:6854
+t=2026-03-25T11:12:30+0500 lvl=info msg="join connections" obj=join id=0561c283eb52 l=127.0.0.1:8080 r=91.108.5.99:20988
+t=2026-03-25T11:14:26+0500 lvl=info msg="join connections" obj=join id=df6e655f8b62 l=127.0.0.1:8080 r=91.108.5.99:17872
+t=2026-03-25T11:15:53+0500 lvl=info msg="join connections" obj=join id=b0673a85c376 l=127.0.0.1:8080 r=91.108.5.99:27750
+t=2026-03-25T11:17:31+0500 lvl=info msg="join connections" obj=join id=f94fe1e33de3 l=127.0.0.1:8080 r=91.108.5.99:58718
+t=2026-03-25T11:19:01+0500 lvl=info msg="join connections" obj=join id=5e78fd830dd3 l=127.0.0.1:8080 r=91.108.5.99:62490
+t=2026-03-25T11:20:25+0500 lvl=warn msg="failed to open private leg" id=aa30d5ba52da privaddr=localhost:8080 err="dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+t=2026-03-25T11:22:09+0500 lvl=info msg="join connections" obj=join id=8a34ac4503a3 l=127.0.0.1:8080 r=91.108.5.99:63370
+t=2026-03-25T11:24:05+0500 lvl=info msg="join connections" obj=join id=5d006259cab4 l=127.0.0.1:8080 r=91.108.5.99:43552
+t=2026-03-25T11:26:04+0500 lvl=info msg="join connections" obj=join id=b1c465532efd l=127.0.0.1:8080 r=91.108.5.99:50734
+t=2026-03-25T11:27:26+0500 lvl=info msg="join connections" obj=join id=a9f6614dc5a6 l=127.0.0.1:8080 r=91.108.5.99:42206
+t=2026-03-25T11:28:27+0500 lvl=info msg="join connections" obj=join id=6fab1b78c740 l=127.0.0.1:8080 r=91.108.5.99:55960
+t=2026-03-25T11:30:24+0500 lvl=info msg="join connections" obj=join id=0b3bab5eb1c6 l=127.0.0.1:8080 r=91.108.5.99:16734
+t=2026-03-25T11:32:13+0500 lvl=info msg="join connections" obj=join id=cc0a5b92a395 l=127.0.0.1:8080 r=91.108.5.99:50706
+t=2026-03-25T11:33:41+0500 lvl=info msg="join connections" obj=join id=3b1b14e96309 l=127.0.0.1:8080 r=91.108.5.99:27752
+t=2026-03-25T11:35:20+0500 lvl=warn msg="failed to open private leg" id=cb80d6523e75 privaddr=localhost:8080 err="dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+t=2026-03-25T11:36:52+0500 lvl=info msg="join connections" obj=join id=4d0a9044e0ef l=127.0.0.1:8080 r=91.108.5.99:33856
+t=2026-03-25T11:38:53+0500 lvl=info msg="join connections" obj=join id=3e3da97be4e7 l=127.0.0.1:8080 r=91.108.5.99:33150
+t=2026-03-25T11:40:05+0500 lvl=info msg="join connections" obj=join id=e845f4a157dc l=127.0.0.1:8080 r=91.108.5.99:19544
+t=2026-03-25T11:41:48+0500 lvl=info msg="join connections" obj=join id=33ac67e58283 l=127.0.0.1:8080 r=91.108.5.99:59762
+t=2026-03-25T11:43:42+0500 lvl=info msg="join connections" obj=join id=b259d5111e67 l=127.0.0.1:8080 r=91.108.5.99:25434
+t=2026-03-25T11:44:56+0500 lvl=warn msg="failed to open private leg" id=2ed9b7abc27a privaddr=localhost:8080 err="dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+t=2026-03-25T11:46:09+0500 lvl=info msg="join connections" obj=join id=88310de8487d l=127.0.0.1:8080 r=91.108.5.99:29322
+t=2026-03-25T11:48:06+0500 lvl=info msg="join connections" obj=join id=97fe4382bb45 l=127.0.0.1:8080 r=91.108.5.99:20234
+t=2026-03-25T11:49:58+0500 lvl=info msg="join connections" obj=join id=e81029f459e2 l=127.0.0.1:8080 r=91.108.5.99:44626
+t=2026-03-25T11:51:59+0500 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=54e19c8b0ed4 clientid=d2c0f111484acd4d603ec29bbb96a392
+t=2026-03-25T11:51:59+0500 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=0444ce01a161 err="session closed"
+t=2026-03-25T11:52:02+0500 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-25T11:52:02+0500 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-25T11:53:42+0500 lvl=info msg="join connections" obj=join id=86d2a26b4e7b l=127.0.0.1:8080 r=91.108.5.99:49964
+t=2026-03-25T11:55:37+0500 lvl=info msg="join connections" obj=join id=7d15c7ee14f8 l=127.0.0.1:8080 r=91.108.5.99:29344
+t=2026-03-25T11:57:07+0500 lvl=info msg="join connections" obj=join id=4f626533847c l=127.0.0.1:8080 r=91.108.5.99:24404
+t=2026-03-25T11:58:18+0500 lvl=info msg="join connections" obj=join id=0d048ac33a76 l=127.0.0.1:8080 r=91.108.5.99:49172
+t=2026-03-25T11:59:39+0500 lvl=info msg="join connections" obj=join id=f6369a1a1a8b l=127.0.0.1:8080 r=91.108.5.99:18986
+t=2026-03-25T12:00:54+0500 lvl=info msg="join connections" obj=join id=2e407556418b l=127.0.0.1:8080 r=91.108.5.99:32554
+t=2026-03-25T12:02:00+0500 lvl=info msg="join connections" obj=join id=18b28fdc2ae8 l=127.0.0.1:8080 r=91.108.5.99:35916
+t=2026-03-25T12:03:34+0500 lvl=info msg="join connections" obj=join id=0c38c27973af l=127.0.0.1:8080 r=91.108.5.99:21792
+t=2026-03-25T12:05:32+0500 lvl=info msg="join connections" obj=join id=0469002dec44 l=127.0.0.1:8080 r=91.108.5.99:43958
+t=2026-03-25T12:06:50+0500 lvl=info msg="join connections" obj=join id=bc429027e033 l=127.0.0.1:8080 r=91.108.5.99:19354
+t=2026-03-25T12:07:07+0500 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=c47d14fa45c8 clientid=d2c0f111484acd4d603ec29bbb96a392
+t=2026-03-25T12:07:07+0500 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=0444ce01a161 err="session closed"
+t=2026-03-25T12:07:17+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2026-03-25T12:07:18+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T12:07:29+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2026-03-25T12:07:31+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T12:07:35+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T12:07:43+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T12:07:59+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T12:08:30+0500 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-25T12:08:30+0500 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-25T12:08:58+0500 lvl=info msg="join connections" obj=join id=0111af05e9f7 l=127.0.0.1:8080 r=91.108.5.99:53454
+t=2026-03-25T12:10:10+0500 lvl=info msg="join connections" obj=join id=3af03d420e6b l=127.0.0.1:8080 r=91.108.5.99:38804
+t=2026-03-25T12:11:50+0500 lvl=info msg="join connections" obj=join id=04ad0010428c l=127.0.0.1:8080 r=91.108.5.99:57984
+t=2026-03-25T13:30:06+0500 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=2d8b90d3162e clientid=d2c0f111484acd4d603ec29bbb96a392
+t=2026-03-25T13:30:06+0500 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=0444ce01a161 err="read tcp 172.20.10.2:60321->3.123.83.158:443: wsarecv: An established connection was aborted by the software in your host machine."
+t=2026-03-25T13:30:06+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T13:30:07+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T13:30:08+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T15:52:53+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T15:52:53+0500 lvl=warn msg="failed to check for update" obj=updater err="Post \"https://update.ngrok-agent.com/check\": dial tcp: lookup update.ngrok-agent.com: no such host"
+t=2026-03-25T15:52:57+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T15:53:05+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T15:53:21+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T15:53:51+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T15:54:23+0500 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-25T15:54:23+0500 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-25T15:55:03+0500 lvl=info msg="join connections" obj=join id=a83561f3452c l=127.0.0.1:8080 r=91.108.5.99:36492
+t=2026-03-25T15:55:17+0500 lvl=info msg="join connections" obj=join id=b246566efea9 l=127.0.0.1:8080 r=95.214.211.140:26937
+t=2026-03-25T15:55:17+0500 lvl=info msg="join connections" obj=join id=edefa9d9ba68 l=127.0.0.1:8080 r=95.214.211.140:26937
+t=2026-03-25T15:55:23+0500 lvl=info msg="join connections" obj=join id=cc1a9d3be5b7 l=127.0.0.1:8080 r=95.214.211.140:35286
+t=2026-03-25T15:56:27+0500 lvl=info msg="join connections" obj=join id=bc22156cac2d l=127.0.0.1:8080 r=91.108.5.99:48938
+t=2026-03-25T15:57:51+0500 lvl=info msg="join connections" obj=join id=ebc8fecb7152 l=127.0.0.1:8080 r=91.108.5.99:33310
+t=2026-03-25T15:59:01+0500 lvl=info msg="join connections" obj=join id=21865baa4a78 l=127.0.0.1:8080 r=91.108.5.99:41550
+t=2026-03-25T16:00:12+0500 lvl=info msg="join connections" obj=join id=bdcf7d269b2d l=127.0.0.1:8080 r=91.108.5.99:27252
+t=2026-03-25T16:01:18+0500 lvl=info msg="join connections" obj=join id=ac3b4ecfab56 l=127.0.0.1:8080 r=91.108.5.99:28324
+t=2026-03-25T16:02:44+0500 lvl=info msg="join connections" obj=join id=64777c413803 l=127.0.0.1:8080 r=91.108.5.99:30494
+t=2026-03-25T16:04:31+0500 lvl=info msg="join connections" obj=join id=c2d37e519450 l=127.0.0.1:8080 r=91.108.5.99:63874
+t=2026-03-25T16:05:35+0500 lvl=info msg="join connections" obj=join id=c3f52ce13356 l=127.0.0.1:8080 r=91.108.5.99:61974
+t=2026-03-25T16:07:17+0500 lvl=info msg="join connections" obj=join id=0fd2649e209b l=127.0.0.1:8080 r=91.108.5.99:39310
+t=2026-03-25T16:09:15+0500 lvl=info msg="join connections" obj=join id=498d8a39c3ca l=127.0.0.1:8080 r=91.108.5.99:38250
+t=2026-03-25T16:10:18+0500 lvl=info msg="join connections" obj=join id=4bc99501beb9 l=127.0.0.1:8080 r=91.108.5.99:22834
+t=2026-03-25T16:11:21+0500 lvl=info msg="join connections" obj=join id=93dcd9f1f88d l=127.0.0.1:8080 r=91.108.5.99:50326
+t=2026-03-25T16:12:35+0500 lvl=info msg="join connections" obj=join id=07ab45b00145 l=127.0.0.1:8080 r=91.108.5.99:61936
+t=2026-03-25T16:13:52+0500 lvl=info msg="join connections" obj=join id=7f9ead742eba l=127.0.0.1:8080 r=91.108.5.99:33962
+t=2026-03-25T16:14:54+0500 lvl=info msg="join connections" obj=join id=afe72a35df20 l=127.0.0.1:8080 r=91.108.5.99:36858
+t=2026-03-25T16:16:39+0500 lvl=info msg="join connections" obj=join id=7af8263b4428 l=127.0.0.1:8080 r=91.108.5.99:46194
+t=2026-03-25T16:17:54+0500 lvl=info msg="join connections" obj=join id=328f8fc782cb l=127.0.0.1:8080 r=91.108.5.99:42466
+t=2026-03-25T16:19:06+0500 lvl=info msg="join connections" obj=join id=8371c48b313c l=127.0.0.1:8080 r=91.108.5.99:30616
+t=2026-03-25T16:20:16+0500 lvl=info msg="join connections" obj=join id=04817c9c7768 l=127.0.0.1:8080 r=91.108.5.99:56446
+t=2026-03-25T16:21:49+0500 lvl=info msg="join connections" obj=join id=304ba22f3984 l=127.0.0.1:8080 r=91.108.5.99:25610
+t=2026-03-25T16:23:00+0500 lvl=info msg="join connections" obj=join id=464ba3c91794 l=127.0.0.1:8080 r=91.108.5.99:20128
+t=2026-03-25T16:24:03+0500 lvl=info msg="join connections" obj=join id=7580539de95f l=127.0.0.1:8080 r=91.108.5.99:57050
+t=2026-03-25T16:25:28+0500 lvl=info msg="join connections" obj=join id=9cd24fa7b60a l=127.0.0.1:8080 r=91.108.5.99:39730
+t=2026-03-25T16:27:14+0500 lvl=info msg="join connections" obj=join id=08f6c0939993 l=127.0.0.1:8080 r=91.108.5.99:35596
+t=2026-03-25T16:28:41+0500 lvl=info msg="join connections" obj=join id=d0d041a361e9 l=127.0.0.1:8080 r=91.108.5.99:43694
+t=2026-03-25T16:30:40+0500 lvl=info msg="join connections" obj=join id=63752e797643 l=127.0.0.1:8080 r=91.108.5.99:55570
+t=2026-03-25T16:32:06+0500 lvl=info msg="join connections" obj=join id=78a454dd8026 l=127.0.0.1:8080 r=91.108.5.99:42804
+t=2026-03-25T16:34:48+0500 lvl=info msg="join connections" obj=join id=a7aa5e8fa6b2 l=127.0.0.1:8080 r=91.108.5.99:63932
+t=2026-03-25T16:35:53+0500 lvl=info msg="join connections" obj=join id=c2c8de0b232a l=127.0.0.1:8080 r=91.108.5.99:43704
+t=2026-03-25T16:36:55+0500 lvl=info msg="join connections" obj=join id=d619f2a9d053 l=127.0.0.1:8080 r=91.108.5.99:17852
+t=2026-03-25T16:38:33+0500 lvl=info msg="join connections" obj=join id=00e28de8371b l=127.0.0.1:8080 r=91.108.5.99:25768
+t=2026-03-25T16:39:50+0500 lvl=info msg="join connections" obj=join id=e6988d63b60a l=127.0.0.1:8080 r=91.108.5.99:42108
+t=2026-03-25T16:41:11+0500 lvl=info msg="join connections" obj=join id=f2e6dab8486f l=127.0.0.1:8080 r=91.108.5.99:48700
+t=2026-03-25T16:43:07+0500 lvl=info msg="join connections" obj=join id=dae10e3ff0f4 l=127.0.0.1:8080 r=91.108.5.99:19522
+t=2026-03-25T16:44:12+0500 lvl=info msg="join connections" obj=join id=6741b64c148b l=127.0.0.1:8080 r=95.214.211.140:53145
+t=2026-03-25T16:44:13+0500 lvl=info msg="join connections" obj=join id=c4e18833f626 l=127.0.0.1:8080 r=95.214.211.140:53145
+t=2026-03-25T16:44:29+0500 lvl=info msg="join connections" obj=join id=67e53638b4e3 l=127.0.0.1:8080 r=91.108.5.99:34860
+t=2026-03-25T16:44:50+0500 lvl=info msg="join connections" obj=join id=6bda825e057e l=127.0.0.1:8080 r=95.214.211.140:30786
+t=2026-03-25T16:45:32+0500 lvl=info msg="join connections" obj=join id=eb16da0b3902 l=127.0.0.1:8080 r=95.214.211.140:11664
+t=2026-03-25T16:46:07+0500 lvl=info msg="join connections" obj=join id=3e2d657a8a90 l=127.0.0.1:8080 r=91.108.5.99:31896
+t=2026-03-25T16:48:04+0500 lvl=info msg="join connections" obj=join id=0025198e4b40 l=127.0.0.1:8080 r=91.108.5.99:17606
+t=2026-03-25T16:49:13+0500 lvl=info msg="join connections" obj=join id=9c31c9077bfe l=127.0.0.1:8080 r=91.108.5.99:62310
+t=2026-03-25T16:50:52+0500 lvl=info msg="join connections" obj=join id=c93a9cf1b940 l=127.0.0.1:8080 r=91.108.5.99:29606
+t=2026-03-25T16:52:27+0500 lvl=warn msg="failed to open private leg" id=cdb82b07f9ed privaddr=localhost:8080 err="dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+t=2026-03-25T16:54:22+0500 lvl=warn msg="failed to open private leg" id=2cd0db7204ac privaddr=localhost:8080 err="dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+t=2026-03-25T16:56:06+0500 lvl=info msg="join connections" obj=join id=751bb0958a5f l=127.0.0.1:8080 r=91.108.5.99:42504
+t=2026-03-25T16:57:44+0500 lvl=info msg="join connections" obj=join id=2f7ce95fe9b2 l=127.0.0.1:8080 r=91.108.5.99:59308
+t=2026-03-25T16:58:49+0500 lvl=info msg="join connections" obj=join id=c1f780b27d8e l=127.0.0.1:8080 r=91.108.5.99:28922
+t=2026-03-25T17:00:26+0500 lvl=info msg="join connections" obj=join id=8c3a4d8ba9ce l=127.0.0.1:8080 r=91.108.5.99:29716
+t=2026-03-25T17:01:55+0500 lvl=info msg="join connections" obj=join id=9cad58016fef l=127.0.0.1:8080 r=91.108.5.99:32238
+t=2026-03-25T17:03:31+0500 lvl=info msg="join connections" obj=join id=f4e69affa1dd l=127.0.0.1:8080 r=91.108.5.99:31058
+t=2026-03-25T17:04:39+0500 lvl=info msg="join connections" obj=join id=3efbfa939432 l=127.0.0.1:8080 r=91.108.5.99:60420
+t=2026-03-25T17:06:36+0500 lvl=info msg="join connections" obj=join id=5f4d718ea9be l=127.0.0.1:8080 r=91.108.5.99:20208
+t=2026-03-25T17:08:36+0500 lvl=info msg="join connections" obj=join id=3c272c822f35 l=127.0.0.1:8080 r=91.108.5.99:24760
+t=2026-03-25T17:09:39+0500 lvl=info msg="join connections" obj=join id=822aa3175599 l=127.0.0.1:8080 r=91.108.5.99:61990
+t=2026-03-25T17:10:43+0500 lvl=info msg="join connections" obj=join id=f4ae6c53671e l=127.0.0.1:8080 r=91.108.5.99:28158
+t=2026-03-25T17:12:30+0500 lvl=info msg="join connections" obj=join id=3c73692b33ce l=127.0.0.1:8080 r=91.108.5.99:50856
+t=2026-03-25T17:14:04+0500 lvl=info msg="join connections" obj=join id=b3d9cb2fb702 l=127.0.0.1:8080 r=91.108.5.99:60628
+t=2026-03-25T17:15:18+0500 lvl=info msg="join connections" obj=join id=cb24e440899d l=127.0.0.1:8080 r=91.108.5.99:45910
+t=2026-03-25T17:17:09+0500 lvl=info msg="join connections" obj=join id=f51640b8d874 l=127.0.0.1:8080 r=91.108.5.99:22334
+t=2026-03-25T17:18:46+0500 lvl=info msg="join connections" obj=join id=90d8de5bc40b l=127.0.0.1:8080 r=91.108.5.99:35740
+t=2026-03-25T17:20:30+0500 lvl=info msg="join connections" obj=join id=7ae476f99493 l=127.0.0.1:8080 r=91.108.5.99:55794
+t=2026-03-25T17:22:06+0500 lvl=info msg="join connections" obj=join id=2b9d502935ad l=127.0.0.1:8080 r=91.108.5.99:49502
+t=2026-03-25T17:23:33+0500 lvl=info msg="join connections" obj=join id=68e7970d1d92 l=127.0.0.1:8080 r=91.108.5.99:22776
+t=2026-03-25T17:25:23+0500 lvl=info msg="join connections" obj=join id=7e58378a1ed9 l=127.0.0.1:8080 r=91.108.5.99:38738
+t=2026-03-25T17:26:39+0500 lvl=info msg="join connections" obj=join id=18c2e9141625 l=127.0.0.1:8080 r=91.108.5.99:47780
+t=2026-03-25T17:31:09+0500 lvl=info msg="join connections" obj=join id=e544471000a7 l=127.0.0.1:8080 r=95.214.211.140:16996
+t=2026-03-25T17:53:08+0500 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=11f7e4a13ff7 clientid=d2c0f111484acd4d603ec29bbb96a392
+t=2026-03-25T17:53:08+0500 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=0444ce01a161 err="session closed"
+t=2026-03-25T17:53:09+0500 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-25T17:53:09+0500 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-25T18:27:21+0500 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=0444ce01a161 err="read tcp 172.20.10.2:56681->3.125.92.105:443: wsarecv: An existing connection was forcibly closed by the remote host."
+t=2026-03-25T18:27:21+0500 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=5ec2964d0227 clientid=d2c0f111484acd4d603ec29bbb96a392
+t=2026-03-25T18:27:21+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T18:27:22+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T18:27:23+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T22:03:53+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T22:03:54+0500 lvl=warn msg="failed to check for update" obj=updater err="Post \"https://update.ngrok-agent.com/check\": dial tcp: lookup update.ngrok-agent.com: no such host"
+t=2026-03-25T22:03:57+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T22:04:05+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T22:04:21+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T22:04:51+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T22:05:21+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T22:05:54+0500 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-25T22:05:54+0500 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-25T22:27:03+0500 lvl=info msg="join connections" obj=join id=fe26eed4c641 l=127.0.0.1:8080 r=188.113.250.143:41660
+t=2026-03-25T22:27:34+0500 lvl=info msg="join connections" obj=join id=6d1d1796300a l=127.0.0.1:8080 r=188.113.250.143:41660
+t=2026-03-25T23:00:48+0500 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=8e3409121ac3 clientid=d2c0f111484acd4d603ec29bbb96a392
+t=2026-03-25T23:00:48+0500 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=0444ce01a161 err="session closed"
+t=2026-03-25T23:00:48+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T23:00:49+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T23:00:50+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T23:00:52+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T23:00:56+0500 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-25T23:01:17+0500 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-25T23:01:17+0500 lvl=info msg="tunnel session started" obj=tunnels.session
